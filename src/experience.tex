@@ -1,0 +1,41 @@
+% !TEX root = ../resume.tex
+%-----------EXPERIENCE-----------%
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Marsh -- Guy Carpenter}{New York City, New York, USA}
+    \resumeSubSubheading
+    {Senior Analyst, Data Strategy (Applied NLP)}{Jan 2025 -- Present}
+    \resumeItemListStart
+        \resumeItem{Trained a Transformer+CRF NER model in PyTorch to semantically chunk 40+ page reinsurance contracts, achieving 0.92 F1 and 0.95 token accuracy on a 300-page eval set; deployed via Databricks Model Serving as the chunking layer for a production RAG pipeline.}
+        \resumeItem{Shipped an Octen/Octen-Embedding-0.6B + FAISS auto-tagging service indexing 50K+ documents and assigning 6K+ unique tags; achieved 0.87 precision / 0.83 recall on a 30K-document evaluation, replacing manual tagging across enterprise search.}
+        \resumeItem{Built an end-to-end ML lifecycle on Databricks + MLflow: annotation UI, 25+ dbt models curating training-ready tables, experiment tracking, model registry, and post-deployment monitoring via inference logs surfaced on a Databricks dashboard.}
+        \resumeItem{Surfaced recurring contract patterns using semantic similarity analysis, directly informing RFPs that secured \$20M+ in reinsurance premiums.}
+    \resumeItemListEnd
+
+    \resumeSubSubheading
+    {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
+    \resumeItemListStart
+        \resumeItem{Extended the document parsing engine beyond DOCX to support multiple formats, improving extraction accuracy and robustness across a corpus of 10K+ documents.}
+        \resumeItem{Designed an automated pipeline integrating the in-house labeling application with Azure Data Lake, eliminating manual data transfer and accelerating annotation throughput.}
+    \resumeItemListEnd
+
+
+    \resumeSubheading
+    {TCW Group}{Los Angeles, California, USA}
+    \resumeSubSubheading
+    {Data Engineering Intern}{Jun 2023 -- Aug 2023}
+    \resumeItemListStart
+        \resumeItem{Designed and shipped a Python/SQL data reconciliation system resolving inconsistencies between cloud and legacy databases; leveraged multiprocessing and concurrency to cut runtime by 75\%.}
+        \resumeItem{Automated data lineage tracing through a Python graph-processing script, reducing manual operations workload by 80\% and freeing the team to focus on higher-value work.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {University of Rochester}{Rochester, New York, USA}
+    \resumeSubSubheading
+    {Teaching Assistant -- Intro to Artificial Intelligence, Intro to CS}{Jan 2022 -- Dec 2022}
+
+
+
+\resumeSubHeadingListEnd
