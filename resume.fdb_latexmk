@@ -1,7 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1778270572.48991 "/home/roy/github/LatexResume/resume.tex" "resume.pdf" "resume" 1778270572.92656 0
+["pdflatex"] 1778297829.7421 "resume.tex" "resume.pdf" "resume" 1778297830.06395 0
   "/etc/texmf/web2c/texmf.cnf" 1777165592.35451 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/roy/github/LatexResume/resume.tex" 1778270572.3419 1714 0442c1e4e7d8642e6ca22f39e3fec73b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1622837620 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/lato/a_rt66h3.enc" 1561498483 3345 f5bff336afd6959239b79815a9c623d1 ""
@@ -116,16 +115,16 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1777165607.5442 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1777165627 8213593 d8c9774ffc025815a59bd87d5d8a558c ""
-  "custom-commands.aux" 1778270572.79399 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
+  "custom-commands.aux" 1778297829.96677 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
   "custom-commands.tex" 1777165238.87277 1166 1db8dc465c8ecb6d92e028edf1c95fac ""
-  "resume.aux" 1778270572.86582 709 d916b03b809c9e756086b1bbb0c5f10e "pdflatex"
-  "resume.out" 1778270572.87004 428 a82e7e3888997384b1d45ac2dd87cfd4 "pdflatex"
-  "resume.tex" 1778270572.3419 1714 0442c1e4e7d8642e6ca22f39e3fec73b ""
+  "resume.aux" 1778297830.02277 709 d916b03b809c9e756086b1bbb0c5f10e "pdflatex"
+  "resume.out" 1778297830.02277 428 a82e7e3888997384b1d45ac2dd87cfd4 "pdflatex"
+  "resume.tex" 1778297825.49476 1714 0442c1e4e7d8642e6ca22f39e3fec73b ""
   "src/education.tex" 1778031960.69512 512 2a1e185e7b87c4a003a35fa037d542c8 ""
-  "src/experience.tex" 1778270567.03934 2621 27454aad7a7f5d3ba22e010ce58dfe62 ""
-  "src/heading.tex" 1777167131.58229 341 d1689c5761c2d8424e69b083499ecb26 ""
-  "src/projects.tex" 1777167037.04608 878 dff164039133cd42aaa5370c7fb5f871 ""
-  "src/skills.tex" 1778270567.03934 529 b2675b1405b4271a9c725a2fb3ad5a68 ""
+  "src/experience.tex" 1778297825.49875 2754 ae18b29a14138013d97837c8858f96ea ""
+  "src/heading.tex" 1778297825.49875 467 1321f3c2659e193cfbb6008d929d265e ""
+  "src/projects.tex" 1778297825.49476 878 dff164039133cd42aaa5370c7fb5f871 ""
+  "src/skills.tex" 1778297825.49476 529 b2675b1405b4271a9c725a2fb3ad5a68 ""
   (generated)
   "custom-commands.aux"
   "resume.aux"
