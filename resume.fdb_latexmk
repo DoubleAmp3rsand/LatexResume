@@ -1,6 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1778297936.47521 "resume.tex" "resume.pdf" "resume" 1778297936.81024 0
+["pdflatex"] 1778299545.423 "/home/roy/github/LatexResume/resume.tex" "resume.pdf" "resume" 1778299545.83241 0
   "/etc/texmf/web2c/texmf.cnf" 1777165592.35451 475 c0e671620eb5563b2130f56340a5fde8 ""
+  "/home/roy/github/LatexResume/resume.tex" 1778297929.39936 1715 ed35fb850d717ac6815714890930b89a ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1622837620 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/lato/a_rt66h3.enc" 1561498483 3345 f5bff336afd6959239b79815a9c623d1 ""
@@ -31,6 +32,7 @@
   "/usr/share/texlive/texmf-dist/fonts/tfm/typoland/lato/Lato-Regular-OT1-TLF.tfm" 1508701834 15472 9858d01ce8b81550ea3f48e55de0d193 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/typoland/lato/Lato-Regular-TS1-TLF--base.tfm" 1561151678 1440 0ce64e417eb830e7eee4e40070126c6d ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/typoland/lato/Lato-Regular-TS1-TLF.tfm" 1561151678 1476 2ae9c811ee12207bc9693626a2fc2c0b ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb" 1248133631 32587 1788b0c1c5b39540c96f5e42ccd6dae8 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb" 1651520503 295323 d099723373a00cc17d5ae0c9738bb5b3 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/typoland/lato/Lato-Bold.pfb" 1561498483 440414 ec7bef9aca5d79a80bbd76185c8c7134 ""
@@ -114,15 +116,15 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1777165607.5442 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1777165627 8213593 d8c9774ffc025815a59bd87d5d8a558c ""
-  "custom-commands.aux" 1778297936.7074 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
+  "custom-commands.aux" 1778299545.71463 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
   "custom-commands.tex" 1777165238.87277 1166 1db8dc465c8ecb6d92e028edf1c95fac ""
-  "resume.aux" 1778297936.7674 702 405136d8533263f201b82c9a97970115 "pdflatex"
-  "resume.out" 1778297936.7674 390 0d3cde55b745b7d0d642fe55ec22d508 "pdflatex"
+  "resume.aux" 1778299545.78663 702 405136d8533263f201b82c9a97970115 "pdflatex"
+  "resume.out" 1778299545.78663 390 0d3cde55b745b7d0d642fe55ec22d508 "pdflatex"
   "resume.tex" 1778297929.39936 1715 ed35fb850d717ac6815714890930b89a ""
   "src/education.tex" 1778031960.69512 512 2a1e185e7b87c4a003a35fa037d542c8 ""
   "src/experience.tex" 1778297929.39936 2900 c34fb9f8e6d08563d83c1b1d13ca8c46 ""
   "src/heading.tex" 1778297932.77538 560 5475e066b5cd0a48635cb8731d685b7b ""
-  "src/projects.tex" 1778297929.39936 922 0ee77085bfa5a79af0f5eb837879e15b ""
+  "src/projects.tex" 1778299506.6827 913 256e45aaa7bc3f884434c3269124882c ""
   "src/skills.tex" 1778297929.39936 751 88d8f2b7377b8ac65d310ea636ba3484 ""
   (generated)
   "custom-commands.aux"
