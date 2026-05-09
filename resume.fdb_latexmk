@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1778297810.57762 "resume.tex" "resume.pdf" "resume" 1778297810.89494 0
+["pdflatex"] 1778297936.47521 "resume.tex" "resume.pdf" "resume" 1778297936.81024 0
   "/etc/texmf/web2c/texmf.cnf" 1777165592.35451 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1622837620 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
@@ -114,16 +114,16 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1777165607.5442 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1777165627 8213593 d8c9774ffc025815a59bd87d5d8a558c ""
-  "custom-commands.aux" 1778297810.80267 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
+  "custom-commands.aux" 1778297936.7074 583 cf396e57031e5cbc302da50552829b29 "pdflatex"
   "custom-commands.tex" 1777165238.87277 1166 1db8dc465c8ecb6d92e028edf1c95fac ""
-  "resume.aux" 1778297810.85467 702 405136d8533263f201b82c9a97970115 "pdflatex"
-  "resume.out" 1778297810.85467 390 0d3cde55b745b7d0d642fe55ec22d508 "pdflatex"
-  "resume.tex" 1778297704.29003 1715 ed35fb850d717ac6815714890930b89a ""
+  "resume.aux" 1778297936.7674 702 405136d8533263f201b82c9a97970115 "pdflatex"
+  "resume.out" 1778297936.7674 390 0d3cde55b745b7d0d642fe55ec22d508 "pdflatex"
+  "resume.tex" 1778297929.39936 1715 ed35fb850d717ac6815714890930b89a ""
   "src/education.tex" 1778031960.69512 512 2a1e185e7b87c4a003a35fa037d542c8 ""
-  "src/experience.tex" 1778297740.24625 2900 c34fb9f8e6d08563d83c1b1d13ca8c46 ""
-  "src/heading.tex" 1778297740.24625 463 9a0c618ec8a8e2937023a91476813890 ""
-  "src/projects.tex" 1778297751.54631 922 0ee77085bfa5a79af0f5eb837879e15b ""
-  "src/skills.tex" 1778297704.29403 751 88d8f2b7377b8ac65d310ea636ba3484 ""
+  "src/experience.tex" 1778297929.39936 2900 c34fb9f8e6d08563d83c1b1d13ca8c46 ""
+  "src/heading.tex" 1778297932.77538 560 5475e066b5cd0a48635cb8731d685b7b ""
+  "src/projects.tex" 1778297929.39936 922 0ee77085bfa5a79af0f5eb837879e15b ""
+  "src/skills.tex" 1778297929.39936 751 88d8f2b7377b8ac65d310ea636ba3484 ""
   (generated)
   "custom-commands.aux"
   "resume.aux"
