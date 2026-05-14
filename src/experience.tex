@@ -6,19 +6,19 @@
     \resumeSubheading
     {Marsh -- Guy Carpenter}{New York City, New York, USA}
     \resumeSubSubheading
-    {Senior Analyst, Data Strategy (Applied NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
+    {Senior Analyst, Data Strategy (Data Engineering / Applied NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
     \resumeItemListStart
-        \resumeItem{Generated \$20M+ in new reinsurance premiums by mining historical placements with semantic similarity analysis; identified recurring contract patterns that directly shaped the technical narrative of winning RFPs.}
-        \resumeItem{Designed and evaluated a semantic auto-tagging system over 50K+ documents and 6K+ tags --- defined the sampling strategy, stratified holdout (30K documents), labeling guidelines, and inter-annotator agreement checks; reached 0.87 precision / 0.83 recall, retiring manual tagging across enterprise search.}
-        \resumeItem{Trained a Transformer+CRF NER model in PyTorch to semantically chunk 40+ page reinsurance contracts (0.92 F1 / 0.95 token accuracy on a 300-page eval set), turning previously unstructured text into structured tables that unlocked downstream cohort and trend analyses.}
-        \resumeItem{Owned the analytics + ML lifecycle on Databricks: 25+ dbt models curating training-ready tables, MLflow experiment tracking, and stakeholder-facing dashboards that surfaced model quality and inference drift to non-technical business partners.}
+        \resumeItem{Architected Python/SQL ETL pipelines on Databricks ingesting 50K+ reinsurance contracts into Delta tables; surfacing recurring patterns drove \$20M+ in new premiums on winning RFPs.}
+        \resumeItem{Built a Transformer+CRF NER pipeline in PyTorch that chunks 40+ page legal/compliance contracts into structured rows (0.92 F1 / 0.95 token accuracy on a 300-page eval set), turning unstructured text into queryable tables.}
+        \resumeItem{Owned 25+ dbt models curating analysis- and training-ready tables; built MLflow tracking and Databricks dashboards for pipeline health and inference drift, and triaged live ETL issues during high-volume RFP cycles.}
+        \resumeItem{Designed the data layer for a RAG auto-tagging service over 50K+ documents / 6K+ tags (FAISS + Transformer reranker); defined sampling, a 30K-document stratified holdout, and inter-annotator checks, reaching 0.87 precision / 0.83 recall.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
     \resumeItemListStart
-        \resumeItem{Extended the document parsing engine beyond DOCX to multiple formats, raising extraction accuracy and unlocking analysis-ready data across a corpus of 10K+ documents.}
-        \resumeItem{Designed an automated pipeline integrating the in-house labeling application with Azure Data Lake, eliminating manual data transfer and accelerating labeled-data throughput for downstream modeling.}
+        \resumeItem{Built an automated ETL pipeline from the in-house labeling app to Azure Data Lake, eliminating manual transfer and accelerating labeled-data throughput for downstream modeling.}
+        \resumeItem{Extended the document parsing engine beyond DOCX to multiple formats, raising extraction accuracy across a corpus of 10K+ regulated documents.}
     \resumeItemListEnd
 
 
@@ -27,8 +27,8 @@
     \resumeSubSubheading
     {Data Engineering Intern}{Jun 2023 -- Aug 2023}
     \resumeItemListStart
-        \resumeItem{Investigated discrepancies between cloud and legacy databases and shipped a Python/SQL reconciliation system to surface and resolve them; leveraged multiprocessing to cut runtime by 75\%, enabling daily data-quality reporting.}
-        \resumeItem{Automated data lineage tracing through a Python graph-processing script, reducing manual operations workload by 80\% and giving analysts a clearer view of upstream data dependencies.}
+        \resumeItem{Shipped a Python/SQL reconciliation pipeline to detect and resolve discrepancies between cloud and legacy databases; parallelized with multiprocessing to cut runtime by 75\% and enable daily data-quality reporting on production financial data.}
+        \resumeItem{Automated data lineage tracing across the warehouse with a Python graph-processing script, reducing manual operations workload by 80\% and giving analysts a clearer view of upstream data dependencies.}
     \resumeItemListEnd
 
     \resumeSubheading
