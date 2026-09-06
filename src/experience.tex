@@ -6,19 +6,19 @@
     \resumeSubheading
     {Marsh -- Guy Carpenter}{New York City, New York, USA}
     \resumeSubSubheading
-    {Senior Analyst, Data Strategy (Data Engineering / Applied NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
+    {Senior Analyst, Data Strategy (Applied ML/NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
     \resumeItemListStart
-        \resumeItem{Architected Python/SQL ETL pipelines on Databricks ingesting 50K+ reinsurance contracts into Delta tables; surfacing recurring patterns drove \$20M+ in new premiums on winning RFPs.}
-        \resumeItem{Built a Transformer+CRF NER pipeline in PyTorch that chunks 40+ page legal/compliance contracts into structured rows (0.92 F1 / 0.95 token accuracy on a 300-page eval set), turning unstructured text into queryable tables.}
-        \resumeItem{Owned 25+ dbt models curating analysis- and training-ready tables; built MLflow tracking and Databricks dashboards for pipeline health and inference drift, and triaged live ETL issues during high-volume RFP cycles.}
-        \resumeItem{Designed the data layer for a RAG auto-tagging service over 50K+ documents / 6K+ tags (FAISS + Transformer reranker); defined sampling, a 30K-document stratified holdout, and inter-annotator checks, reaching 0.87 precision / 0.83 recall.}
+        \resumeItem{Created reusable data and ML workflows with Databricks and MLflow, including 25+ dbt models, experiment tracking, model registry, deployment, and stakeholder-facing drift monitoring.}
+        \resumeItem{Designed, trained, and validated a Transformer+CRF model in PyTorch to structure 40+ page contracts; achieved 0.92 F1 and 0.95 token accuracy on a 300-page test set and replaced a vendor rules-based production pipeline.}
+        \resumeItem{Built a FAISS-based data workflow to search 50K+ documents and assign 6K+ unique tags; achieved 0.87 precision and 0.83 recall on 30K documents, retiring a manual enterprise-search tagging process.}
+        \resumeItem{Analyzed large-scale historical reinsurance placements with semantic similarity methods; translated recurring contract patterns into data-backed RFP recommendations that supported \$2M+ in new limits.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
     \resumeItemListStart
-        \resumeItem{Built an automated ETL pipeline from the in-house labeling app to Azure Data Lake, eliminating manual transfer and accelerating labeled-data throughput for downstream modeling.}
-        \resumeItem{Extended the document parsing engine beyond DOCX to multiple formats, raising extraction accuracy across a corpus of 10K+ regulated documents.}
+        \resumeItem{Designed an automated data pipeline connecting an in-house labeling application to Azure Data Lake, eliminating manual transfers and accelerating annotation throughput for model development.}
+        \resumeItem{Extended a document parsing engine beyond DOCX to support multiple formats, improving extraction accuracy and robustness across a 10K+ document corpus used for downstream NLP.}
     \resumeItemListEnd
 
 
@@ -27,8 +27,8 @@
     \resumeSubSubheading
     {Data Engineering Intern}{Jun 2023 -- Aug 2023}
     \resumeItemListStart
-        \resumeItem{Shipped a Python/SQL reconciliation pipeline to detect and resolve discrepancies between cloud and legacy databases; parallelized with multiprocessing to cut runtime by 75\% and enable daily data-quality reporting on production financial data.}
-        \resumeItem{Automated data lineage tracing across the warehouse with a Python graph-processing script, reducing manual operations workload by 80\% and giving analysts a clearer view of upstream data dependencies.}
+        \resumeItem{Designed and shipped a Python/SQL reconciliation framework to validate investment data across cloud and legacy databases; used parallel processing to reduce runtime by 75\%.}
+        \resumeItem{Modeled data lineage as a graph and automated dependency tracing in Python, reducing manual operations workload by 80\% and improving the reliability of downstream analysis.}
     \resumeItemListEnd
 
     \resumeSubheading
