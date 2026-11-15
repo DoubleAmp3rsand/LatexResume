@@ -8,17 +8,17 @@
     \resumeSubSubheading
     {Analyst, Data Strategy (Applied ML/NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
     \resumeItemListStart
-        \resumeItem{Designed, trained, and validated a Transformer+CRF model in PyTorch to structure 40+ page contracts; achieved 0.92 F1 and 0.95 token accuracy on a 300-page held-out test set, replacing a vendor rules-based production pipeline.}
-        \resumeItem{Built and evaluated a FAISS-based semantic retrieval and tagging system across 50K+ documents and 6K+ unique tags; achieved 0.87 precision and 0.83 recall on 30K documents, retiring a manual enterprise-search workflow.}
-        \resumeItem{Analyzed large-scale historical reinsurance placements with semantic similarity modeling to identify recurring contract patterns; translated findings into data-backed RFP recommendations supporting \$2M+ in new limits.}
-        \resumeItem{Created reusable analytics and ML workflows with Databricks and MLflow, including 25+ dbt models, experiment tracking, model registry, deployment, and stakeholder-facing drift monitoring.}
+        \resumeItem{Replaced regex-based contract extraction with a production Transformer+CRF model in PyTorch, achieving 0.92 F1 on a 300-page test set; processed 15K documents in 20 GPU hours using 200 DBUs, approximately 99\% below an estimated LLM inference baseline.}
+        \resumeItem{Owned training, integration, deployment, and maintenance on Databricks, monitoring regional contract drift and delivering structured data for brokers\textquotesingle{} analysis of historical reinsurance placements.}
+        \resumeItem{Built FAISS clause matching across 50K+ documents against the Lloyd\textquotesingle{}s Standard Wording Library, helping staff find client-accepted terms for negotiations; achieved 0.87 precision and 0.83 recall on 30K documents.}
+        \resumeItem{Built 25+ dbt models combining vendor, Salesforce, and internal data with extracted contract terms; powered an application and SQL analysis for brokers and support teams, eliminating manual Excel compilation and contract-data gathering.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
     \resumeItemListStart
-        \resumeItem{Extended a document parsing engine beyond DOCX to support multiple formats, improving extraction accuracy and robustness across a 10K+ document corpus used for downstream NLP.}
-        \resumeItem{Designed an automated data pipeline connecting an in-house labeling application to Azure Data Lake, eliminating manual transfers and accelerating annotation throughput for model development.}
+        \resumeItem{Extended a document-processing pipeline to support PDF and XML alongside DOCX, routing documents to the appropriate processing systems across a 10K+ document corpus used for downstream NLP.}
+        \resumeItem{Built a scheduled batch pipeline using Kafka to transfer labeling application data from PostgreSQL into Delta Lake tables in Databricks for analysis and model training.}
     \resumeItemListEnd
 
 
@@ -30,10 +30,5 @@
         \resumeItem{Designed and shipped a Python/SQL reconciliation framework to validate investment data across cloud and legacy databases; used parallel processing to reduce runtime by 75\%.}
         \resumeItem{Modeled data lineage as a graph and automated dependency tracing in Python, reducing manual operations workload by 80\% and improving the reliability of downstream analysis.}
     \resumeItemListEnd
-
-    \resumeSubheading
-    {University of Rochester}{Rochester, New York, USA}
-    \resumeSubSubheading
-    {Teaching Assistant -- Intro to Artificial Intelligence, Intro to CS}{Jan 2022 -- Dec 2022}
 
 \resumeSubHeadingListEnd
