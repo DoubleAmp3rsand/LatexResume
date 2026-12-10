@@ -7,7 +7,7 @@
 
 \documentclass[letterpaper,11pt]{article}
 
-\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -48,7 +48,13 @@
   \vspace{-6pt}\raggedright\large
 }{}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
+% Map font glyphs to searchable PDF text.
+\input{glyphtounicode}
+\pdfglyphtounicode{uniFB00}{0066 0066}
+\pdfglyphtounicode{uniFB01}{0066 0069}
+\pdfglyphtounicode{uniFB02}{0066 006C}
+\pdfglyphtounicode{uniFB03}{0066 0066 0069}
+\pdfglyphtounicode{uniFB04}{0066 0066 006C}
 \pdfgentounicode=1
 
 %-------------------------%
