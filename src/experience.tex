@@ -6,19 +6,18 @@
     \resumeSubheading
     {Marsh -- Guy Carpenter}{New York City, New York, USA}
     \resumeSubSubheading
-    {Analyst, Data Strategy (Applied ML/NLP) -- promoted from Co-op}{Jan 2025 - Present}
+    {Analyst, Data Strategy (Applied ML/NLP) -- promoted from Co-op}{Jan 2025 -- Present}
     \resumeItemListStart
-        \resumeItem{Built 25+ dbt models on Databricks that joined vendor, Salesforce, and internal data with extracted contract terms. Powered a broker application and SQL analysis that replaced manual Excel compilation and contract lookups.}
-        \resumeItem{Replaced regex extraction with a production PyTorch Transformer+CRF model (0.92 F1 on 300 test pages). Converted 15K documents into structured data in 20 GPU hours (200 DBUs).}
-        \resumeItem{Monitored pipeline health and regional contract drift in Databricks dashboards. Tracked experiments and registered model versions in MLflow.}
-        \resumeItem{Built a FAISS workflow that matched clauses across 50K+ documents to the Lloyd\textquotesingle{}s Standard Wording Library, helping staff find client-accepted terms for negotiations. Reached 0.87 precision and 0.83 recall on 30K documents.}
+        \resumeItem{Shipped a broker-facing app and SQL layer on 25+ Databricks dbt models that combined Salesforce, vendor, and internal data with extracted contract terms. Replaced manual Excel compilation and contract lookups for brokers and support teams.}
+        \resumeItem{Enabled negotiators to find client-accepted clauses by matching 50K+ documents against the Lloyd\textquotesingle{}s Standard Wording Library. Identified recurring contract patterns in historical reinsurance placements and translated them into RFP recommendations that supported \$2M+ in new limits.}
+        \resumeItem{Replaced vendor rules with a task-specific extraction model on Databricks. Reached 0.92 F1 at an estimated inference cost 99\% below the LLM baseline, and used MLflow to track experiments and register model versions.}
+        \resumeItem{Gave business teams visibility into regional contract drift through Databricks dashboards built from production inference logs.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
     \resumeItemListStart
-        \resumeItem{Built a scheduled Kafka batch pipeline that moved labeling data from PostgreSQL into Databricks Delta Lake tables backed by Azure Data Lake for analysis and model training.}
-        \resumeItem{Extended a document-processing pipeline to support PDF and XML alongside DOCX, routing documents to the appropriate processing systems across a 10K+ document corpus used for downstream NLP.}
+        \resumeItem{Built a scheduled Kafka batch pipeline that moved labeling data from PostgreSQL to Databricks Delta Lake tables on Azure Data Lake, eliminating manual transfers for model training.}
     \resumeItemListEnd
 
 
@@ -27,8 +26,8 @@
     \resumeSubSubheading
     {Data Engineering Intern}{Jun 2023 -- Aug 2023}
     \resumeItemListStart
-        \resumeItem{Designed and shipped a Python/SQL reconciliation framework to validate investment data across cloud and legacy databases; used parallel processing to reduce runtime by 75\%.}
-        \resumeItem{Modeled data lineage as a graph and automated dependency tracing in Python, reducing manual operations workload by 80\% and improving the reliability of downstream analysis.}
+        \resumeItem{Designed and shipped a Python/SQL reconciliation framework to validate investment data across cloud and legacy databases. Parallelized checks to cut runtime by 75\%.}
+        \resumeItem{Automated dependency tracing with a Python lineage graph, reducing manual operations work by 80\%.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
