@@ -1,18 +1,13 @@
 % !TEX root = ../resume.tex
 %-----------PROJECTS-----------%
-\section{Projects \& Research}
+\section{Projects}
 \resumeSubHeadingListStart
 
     \resumeProjectHeading
-    {\textbf{US Natural Catastrophe Loss Gap (1990--Present)} $|$ \href{https://doubleamp3rsand.github.io/post.html?slug=us-cat-analysis}{Write-up}}{}
+    {\textbf{NYC Subway Flood Risk Prediction}}{}
     \resumeItemListStart
-        \resumeItem{Analyzed 30+ years of NOAA, FEMA NFIP, and EM-DAT data to quantify catastrophe insured-loss gaps; fit peril-stratified regressions with bootstrapped 95\% confidence intervals and published reproducible notebooks.}
-    \resumeItemListEnd
-
-    \resumeProjectHeading
-    {\textbf{Pseudo Auto-regressive Inference Using Diffusion Models for Piano Audio Synthesis} $|$ \href{https://hajim.rochester.edu/ece/sites/zduan/teaching/ece477/projects/2023/YuzeWang_ChengkaiKang_FinalReport.pdf}{Paper}}{}
-    \resumeItemListStart
-        \resumeItem{Implemented and trained a U-Net diffusion model in PyTorch with pseudo-autoregressive inference via spectrogram in-painting; evaluated piano synthesis quality and documented results in an undergraduate thesis.}
+        \resumeItem{Built a distributed pipeline with Hadoop MapReduce, HDFS, and Apache Hive to join multi-year NYC subway ridership with NOAA hourly rainfall for flood risk prediction.}
+        \resumeItem{Handled API rate limits during ingestion, deduplicated hourly rainfall data, and filtered out 449K+ records with invalid station complex IDs before the join.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
