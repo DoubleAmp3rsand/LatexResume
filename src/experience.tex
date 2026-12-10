@@ -8,17 +8,16 @@
     \resumeSubSubheading
     {Analyst, Data Strategy (Applied ML/NLP) \textnormal{\textit{-- promoted from Co-op}}}{Jan 2025 -- Present}
     \resumeItemListStart
-        \resumeItem{Designed, trained, and validated a Transformer+CRF model in PyTorch to structure 40+ page contracts; achieved 0.92 F1 and 0.95 token accuracy on a 300-page held-out test set, replacing a vendor rules-based pipeline in production.}
-        \resumeItem{Built an embedding-based analytical tool with FAISS to search 50K+ documents and assign 6K+ unique tags; achieved 0.87 precision and 0.83 recall on 30K documents, retiring a manual enterprise-search tagging workflow.}
-        \resumeItem{Developed semantic-similarity analyses over large-scale historical reinsurance placements to identify recurring contract patterns; translated findings into data-backed RFP recommendations supporting \$2M+ in new limits.}
-        \resumeItem{Developed reusable research and production workflows on Databricks and MLflow, including 25+ dbt models, experiment tracking, model registry, deployment, and stakeholder-facing drift monitoring.}
+        \resumeItem{Used semantic similarity to identify recurring contract patterns across historical reinsurance placements. Translated findings into RFP recommendations that supported \$2M+ in new limits.}
+        \resumeItem{Evaluated a PyTorch Transformer+CRF for long-form contract extraction on 300 held-out pages, achieving 0.92 F1 and 0.95 token accuracy. Deployed the model in place of a rules-based pipeline.}
+        \resumeItem{Evaluated FAISS retrieval for a 50K+ document corpus using a stratified 30K-document holdout and inter-annotator checks. Reached 0.87 precision and 0.83 recall.}
+        \resumeItem{Built 25+ dbt models on Databricks combining Salesforce, vendor, and internal data with extracted contract terms. Tracked model experiments in MLflow and monitored regional contract drift in Databricks.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Co-op, Data Strategy}{Jul 2024 -- Jan 2025}
     \resumeItemListStart
-        \resumeItem{Extended a document parsing engine beyond DOCX to support multiple formats, improving extraction accuracy and robustness across a 10K+ document corpus used for downstream NLP.}
-        \resumeItem{Designed an automated data pipeline connecting an in-house labeling application to Azure Data Lake, eliminating manual transfers and accelerating annotation throughput for model development.}
+        \resumeItem{Built a scheduled Kafka batch pipeline that moved labeling data from PostgreSQL to Databricks Delta Lake tables on Azure Data Lake, eliminating manual transfers for model training.}
     \resumeItemListEnd
 
 
